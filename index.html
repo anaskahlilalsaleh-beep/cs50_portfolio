@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pageTitle">Mohamad-Anas Alsaleh | CS50-Portfolio</title>
+  <meta name="description" content="Portfolio von Mohamad-Anas Alsaleh mit Abschlussprojekten, Programmierübungen und Zertifikaten aus CS50x und CS50P." data-i18n-content="pageDescription">
+  <meta name="theme-color" content="#f5f6ef">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Zum Inhalt springen</a>
+
+  <header class="site-header" id="top">
+    <div class="shell header-layout">
+      <a class="brand" href="#top">
+        <bdi class="brand-mark" aria-hidden="true">MA</bdi>
+        <bdi>Mohamad-Anas</bdi>
+      </a>
+
+      <nav class="site-nav" aria-label="Hauptnavigation" data-i18n-aria-label="navigationLabel">
+        <a href="#projects" data-i18n="projects">Projekte</a>
+        <a href="#exercises" data-i18n="exercises">Übungen</a>
+        <a href="#certificates" data-i18n="certificates">Zertifikate</a>
+        <a href="#contact" data-i18n="contact">Kontakt</a>
+        <a class="nav-github" href="https://github.com/anaskahlilalsaleh-beep" target="_blank" rel="noopener noreferrer" aria-label="GitHub-Profil" data-i18n-aria-label="openGithub">
+          <bdi>GitHub</bdi><span class="arrow external-arrow" aria-hidden="true"></span>
+        </a>
+      </nav>
+
+      <div class="language-switch" id="language-controls" hidden>
+        <label class="sr-only" for="language" data-i18n="languageLabel">Sprache auswählen</label>
+        <select id="language">
+          <option value="de" lang="de">Deutsch</option>
+          <option value="ar" lang="ar">العربية</option>
+          <option value="en" lang="en">English</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name" lang="de" dir="ltr">Mohamad-Anas <span>Alsaleh</span></h1>
+        <p class="hero-description" data-i18n="intro">Ich interessiere mich für Programmierung und Webentwicklung. Hier zeige ich meine Projekte und Übungen aus CS50x und CS50P sowie die Kurszertifikate.</p>
+        <div class="action-group hero-actions">
+          <a class="action action-primary" href="#projects">
+            <span data-i18n="discoverProjects">CS50-Projekte ansehen</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="text-link" href="#exercise-repositories" data-i18n="exerciseRepoTitle">Übungsdateien auf GitHub</a>
+        </div>
+      </div>
+
+      <aside class="skills-panel" aria-labelledby="skills-title">
+        <h2 id="skills-title" data-i18n="technologies">Technische Interessen</h2>
+        <dl class="skills-list">
+          <div>
+            <dt data-i18n="programming">Programmierung</dt>
+            <dd><bdi>Python</bdi><bdi>C</bdi></dd>
+          </div>
+          <div>
+            <dt data-i18n="databases">Datenbanken</dt>
+            <dd><bdi>SQL</bdi></dd>
+          </div>
+          <div>
+            <dt data-i18n="web">Web</dt>
+            <dd><bdi>HTML</bdi><bdi>CSS</bdi><bdi>JavaScript</bdi><bdi>Flask</bdi></dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="featured-section" id="projects" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 class="section-title" id="projects-title" data-i18n="featuredTitle">Ausgewählte Projekte</h2>
+          <p data-i18n="featuredIntro">Meine Abschlussprojekte aus CS50x und CS50P.</p>
+        </div>
+
+        <div class="featured-grid">
+          <article class="feature-card">
+            <div class="feature-art task-art" aria-hidden="true">
+              <div class="task-illustration">
+                <div class="task-toolbar"><i></i><i></i><i></i></div>
+                <div class="task-row"><span class="check-box checked">✓</span><i></i><i></i></div>
+                <div class="task-row"><span class="check-box"></span><i></i><i></i></div>
+                <div class="task-row"><span class="check-box"></span><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <p class="course-tag"><bdi>CS50x</bdi></p>
+              <h3><bdi lang="en">Smart Task Memo</bdi></h3>
+              <p data-i18n="memoDescription">Eine App für Aufgaben und Notizen, die beides an einem Ort zusammenführt.</p>
+              <div class="action-group feature-actions">
+                <a class="action action-light" href="https://github.com/anaskahlilalsaleh-beep/cs50x-final-project" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="viewSource">Quellcode ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+                  <span class="sr-only" lang="en"> – Smart Task Memo</span>
+                </a>
+                <a class="action action-outline" href="https://youtu.be/w70onzzy51Y" aria-label="Demo ansehen – Smart Task Memo" data-i18n-aria-label="memoDemoLabel">
+                  <span data-i18n="watchDemo">Demo ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-art password-art" aria-hidden="true">
+              <div class="password-illustration">
+                <div class="lock-drawing"><i></i></div>
+                <div class="password-slots">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <p class="course-tag"><bdi>CS50P</bdi></p>
+              <h3><bdi lang="en">Password Generator &amp; Manager</bdi></h3>
+              <p data-i18n="passwordDescription">Ein Python-Programm zum Erstellen und Verwalten von Passwörtern.</p>
+              <div class="action-group feature-actions">
+                <a class="action action-light" href="https://github.com/anaskahlilalsaleh-beep/cs50p-final-project" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="viewSource">Quellcode ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+                  <span class="sr-only" lang="en"> – Password Generator &amp; Manager</span>
+                </a>
+                <a class="action action-outline" href="https://youtu.be/Pjb27kfLrW8" aria-label="Demo ansehen – Password Generator &amp; Manager" data-i18n-aria-label="passwordDemoLabel">
+                  <span data-i18n="watchDemo">Demo ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section-spacing" id="exercises" aria-labelledby="exercises-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="exercises-title" data-i18n="exerciseTitle">CS50-Übungen</h2>
+        <p data-i18n="exerciseIntro">Programmieraufgaben aus CS50x und CS50P, von C und Python bis SQL und Webentwicklung.</p>
+      </div>
+
+      <div class="exercise-repositories" id="exercise-repositories">
+        <h3 data-i18n="exerciseRepoTitle">Übungsdateien auf GitHub</h3>
+        <div class="action-group repository-links">
+          <a class="action action-outline" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2" target="_blank" rel="noopener noreferrer">
+            <bdi>CS50x</bdi><span data-i18n="repoPartOne">Teil 1</span><span class="arrow external-arrow" aria-hidden="true"></span>
+          </a>
+          <a class="action action-outline" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-2-2" target="_blank" rel="noopener noreferrer">
+            <bdi>CS50x</bdi><span data-i18n="repoPartTwo">Teil 2</span><span class="arrow external-arrow" aria-hidden="true"></span>
+          </a>
+          <a class="action action-outline" href="https://github.com/anaskahlilalsaleh-beep/cs50p-Projekte" target="_blank" rel="noopener noreferrer">
+            <bdi>CS50P</bdi><span class="arrow external-arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Each filter matches a data-course or data-topic on the exercise cards. -->
+      <div class="filter-toolbar">
+        <div class="filter-list" id="exercise-filters" role="group" aria-label="Übungen filtern" data-i18n-aria-label="filterLabel" hidden>
+          <button type="button" aria-pressed="true" data-filter="all" data-i18n="all">Alle</button>
+          <button type="button" aria-pressed="false" data-filter="cs50x"><bdi>CS50x</bdi></button>
+          <button type="button" aria-pressed="false" data-filter="cs50p"><bdi>CS50P</bdi></button>
+          <button type="button" aria-pressed="false" data-filter="c"><bdi>C</bdi></button>
+          <button type="button" aria-pressed="false" data-filter="python"><bdi>Python</bdi></button>
+          <button type="button" aria-pressed="false" data-filter="sql"><bdi>SQL</bdi></button>
+          <button type="button" aria-pressed="false" data-filter="web" data-i18n="web">Web</button>
+        </div>
+        <p class="filter-count" id="exercise-count" role="status">17 Übungen</p>
+      </div>
+
+      <ul class="exercise-grid" id="exercise-list" role="list">
+        <li class="exercise-card" data-course="cs50x" data-topic="c">
+          <p class="exercise-meta"><bdi>CS50x · C</bdi></p>
+          <h3><bdi lang="en">Cash</bdi></h3>
+          <p data-i18n="cash">Berechnet die kleinste Anzahl an Münzen für einen Wechselgeldbetrag.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/cash" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Cash</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="c">
+          <p class="exercise-meta"><bdi>CS50x · C</bdi></p>
+          <h3><bdi lang="en">Readability</bdi></h3>
+          <p data-i18n="readability">Schätzt das Leseniveau eines Textes anhand von Buchstaben, Wörtern und Sätzen.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/readability" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Readability</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="c">
+          <p class="exercise-meta"><bdi>CS50x · C</bdi></p>
+          <h3><bdi lang="en">Filter</bdi></h3>
+          <p data-i18n="imageFilter">Wendet Filter auf die Pixel eines Bildes an.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/filter-less" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Filter</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="c">
+          <p class="exercise-meta"><bdi>CS50x · C</bdi></p>
+          <h3><bdi lang="en">Speller</bdi></h3>
+          <p data-i18n="speller">Prüft die Rechtschreibung mit einem Wörterbuch in einer Hashtabelle.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-2-2/tree/main/speller" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Speller</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50x · Python</bdi></p>
+          <h3><bdi lang="en">DNA</bdi></h3>
+          <p data-i18n="dna">Vergleicht Muster in einer DNA-Sequenz mit Einträgen in einer Datenbank.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/dna" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – DNA</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50x · Python</bdi></p>
+          <h3><bdi lang="en">Sentimental</bdi></h3>
+          <p data-i18n="sentimental">Setzt frühere Übungen aus C in Python um.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-2-2/tree/main/sentimental-readability" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Sentimental</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="sql">
+          <p class="exercise-meta"><bdi>CS50x · SQL</bdi></p>
+          <h3><bdi lang="en">Movies</bdi></h3>
+          <p data-i18n="movies">Beantwortet Fragen zu Filmen und Besetzungen mit SQL-Abfragen.</p>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="sql">
+          <p class="exercise-meta"><bdi>CS50x · SQL</bdi></p>
+          <h3><bdi lang="en">Fiftyville</bdi></h3>
+          <p data-i18n="fiftyville">Löst ein Rätsel anhand von Hinweisen in einer SQL-Datenbank.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/fiftyville" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Fiftyville</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="web">
+          <p class="exercise-meta"><bdi>CS50x · HTML / CSS</bdi></p>
+          <h3><bdi lang="en">Homepage</bdi></h3>
+          <p data-i18n="homepage">Eine Website mit HTML und CSS, die ich als Übung für CS50x erstellt habe.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/homepage" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Homepage</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50x" data-topic="web">
+          <p class="exercise-meta"><bdi>CS50x · Flask</bdi></p>
+          <h3><bdi lang="en">Finance</bdi></h3>
+          <p data-i18n="finance">Eine Flask-Webanwendung, die Aktienhandel simuliert.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50x-Projekte-1-2/tree/main/finance" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Finance</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">Indoor Voice</bdi></h3>
+          <p data-i18n="indoor">Wandelt Texteingaben in Kleinbuchstaben um.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50p-Projekte/tree/main/cs50p/indoor" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Indoor Voice</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">Playback Speed</bdi></h3>
+          <p data-i18n="playback">Ersetzt Leerzeichen durch Auslassungspunkte, um langsameres Sprechen darzustellen.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50p-Projekte/tree/main/cs50p/playback" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Playback Speed</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">Making Faces</bdi></h3>
+          <p data-i18n="faces">Wandelt Emoticons in Emojis um.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50p-Projekte/tree/main/cs50p/faces" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Making Faces</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">Bank</bdi></h3>
+          <p data-i18n="bank">Wertet Begrüßungen mithilfe von Bedingungen aus.</p>
+          <a class="text-link exercise-source" href="https://github.com/anaskahlilalsaleh-beep/cs50p-Projekte/tree/main/cs50p/bank" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="viewFiles">Dateien ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+            <span class="sr-only" lang="en"> – Bank</span>
+          </a>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">Loops</bdi></h3>
+          <p data-i18n="loops">Verarbeitet wiederholte Eingaben oder Aufgaben mit Schleifen.</p>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">File I/O</bdi></h3>
+          <p data-i18n="fileio">Übungen zum Lesen und Schreiben von Dateien.</p>
+        </li>
+        <li class="exercise-card" data-course="cs50p" data-topic="python">
+          <p class="exercise-meta"><bdi>CS50P · Python</bdi></p>
+          <h3><bdi lang="en">OOP Project</bdi></h3>
+          <p data-i18n="oop">Eine Übung zu Klassen und Objekten in Python.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="certificate-section section-spacing" id="certificates" aria-labelledby="certificates-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 class="section-title" id="certificates-title" data-i18n="certificates">Zertifikate</h2>
+          <p data-i18n="certificateIntro">Kursabschlüsse in Informatik und Python.</p>
+        </div>
+
+        <div class="certificate-grid">
+          <article class="certificate-card">
+            <a class="certificate-preview certificate-preview-x" href="https://certificates.cs50.io/8c651b15-601b-4353-97be-e48b44b89a94.png?size=letter" target="_blank" rel="noopener noreferrer" aria-label="Zertifikat ansehen – CS50x (neuer Tab)" data-i18n-aria-label="openCertificateX">
+              <bdi class="certificate-placeholder" aria-hidden="true">CS50x</bdi>
+              <img src="CS50x.png" alt="" loading="lazy" decoding="async" data-certificate-image>
+            </a>
+            <div class="certificate-details">
+              <div>
+                <h3><bdi lang="en">Introduction to Computer Science</bdi></h3>
+                <p class="certificate-meta"><bdi lang="en">Harvard University</bdi><time datetime="2026-02" data-i18n="certificateDateX">Februar 2026</time></p>
+                <a class="text-link" href="https://certificates.cs50.io/8c651b15-601b-4353-97be-e48b44b89a94.png?size=letter" target="_blank" rel="noopener noreferrer" aria-label="Zertifikat ansehen – CS50x (neuer Tab)" data-i18n-aria-label="openCertificateX">
+                  <span data-i18n="openCertificate">Zertifikat ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+                </a>
+              </div>
+              <figure class="certificate-qr" hidden>
+                <img src="cs50x_qr.png" alt="" width="76" height="76" decoding="async" data-qr-image>
+                <figcaption data-i18n="scanCertificate">Zur Prüfung scannen</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="certificate-card">
+            <a class="certificate-preview certificate-preview-p" href="https://certificates.cs50.io/bef0e207-d141-4938-bd88-ba82da4d8161.pdf?size=letter" target="_blank" rel="noopener noreferrer" aria-label="Zertifikat ansehen – CS50P (neuer Tab)" data-i18n-aria-label="openCertificateP">
+              <bdi class="certificate-placeholder" aria-hidden="true">CS50P</bdi>
+              <img src="CS50P.png" alt="" loading="lazy" decoding="async" data-certificate-image>
+            </a>
+            <div class="certificate-details">
+              <div>
+                <h3><bdi lang="en">Introduction to Programming with Python</bdi></h3>
+                <p class="certificate-meta"><bdi lang="en">Harvard University</bdi><time datetime="2026-03" data-i18n="certificateDateP">März 2026</time></p>
+                <a class="text-link" href="https://certificates.cs50.io/bef0e207-d141-4938-bd88-ba82da4d8161.pdf?size=letter" target="_blank" rel="noopener noreferrer" aria-label="Zertifikat ansehen – CS50P (neuer Tab)" data-i18n-aria-label="openCertificateP">
+                  <span data-i18n="openCertificate">Zertifikat ansehen</span><span class="arrow external-arrow" aria-hidden="true"></span>
+                </a>
+              </div>
+              <figure class="certificate-qr" hidden>
+                <img src="cs50p_qr.png" alt="" width="76" height="76" decoding="async" data-qr-image>
+                <figcaption data-i18n="scanCertificate">Zur Prüfung scannen</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 class="section-title" id="contact-title" data-i18n="contact">Kontakt</h2>
+          <p data-i18n="contactIntro">Für Fragen zu meinen Projekten oder zu einer Zusammenarbeit erreichst du mich per E-Mail.</p>
+        </div>
+        <div class="action-group">
+          <a class="action action-primary" href="mailto:anaskahlilalsaleh@gmail.com">
+            <span data-i18n="sendEmail">E-Mail schreiben</span><span class="arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="action action-outline" href="https://github.com/anaskahlilalsaleh-beep" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="openGithub">GitHub-Profil</span><span class="arrow external-arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <div class="footer-copy">
+        <p>© <bdi>2026 Mohamad-Anas Alsaleh</bdi></p>
+        <p data-i18n="siteCredit">Dieses Portfolio wurde vollständig mit KI erstellt.</p>
+      </div>
+      <button class="text-link consent-settings" type="button" id="analytics-settings" aria-haspopup="dialog" aria-controls="analytics-consent" data-i18n="analyticsTitle" hidden>Statistikeinstellungen</button>
+      <a class="text-link footer-top" href="#top"><span data-i18n="backToTop">Nach oben</span><span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="consent-dialog" id="analytics-consent" aria-labelledby="analytics-heading" aria-describedby="analytics-description">
+    <h2 id="analytics-heading" tabindex="-1" autofocus data-i18n="analyticsTitle">Statistikeinstellungen</h2>
+    <p id="analytics-description" data-i18n="analyticsDescription">Google Analytics ist optional. Wenn du es aktivierst, lädt die Seite Google Analytics, um Besuche zu messen.</p>
+    <div class="action-group consent-actions">
+      <button class="action action-outline" type="button" id="deny-analytics" data-i18n="analyticsDeny">Ablehnen</button>
+      <button class="action action-outline" type="button" id="allow-analytics" data-i18n="analyticsAllow">Erlauben</button>
+    </div>
+  </dialog>
+</body>
+</html>
